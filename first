@@ -1,0 +1,123 @@
+var multiConfig = {
+  "THISROOM": "longhous",
+  "locationColor": "#c9b37e",
+  "locationBackground": "#1a1a1a",
+  "currentView": "",
+  "viewList": [
+    "traininggrounds",
+    "stables",
+    "docks",
+    "forest",
+    "eirikr",
+    "healersroom",
+    "bathhouse",
+    "korbuscabin",
+    "keldascabin",
+    "astrid",
+    "longhousehall",
+    "outerring"
+  ],
+  "defaultView": "longhousehall"
+};
+
+var roomstuff = {
+  "rooms": {
+
+    "traininggrounds": {
+      "rName": "Training Grounds",
+      "backgroundImage": "https://soi-longhous.hyperchat.com/traininggroundsbackground.jpeg",
+      "roomtop": "<center><img src='https://soi-longhous.hyperchat.com/traininggrounds.jpg'><br><i>Steel meets will beneath open sky.</i></center>",
+      "roomdesc": "The earth here is packed hard by countless drills and fallen sweat. Wooden dummies stand scarred and splintered, silent witnesses to lessons learned the painful way. Shouts, steel, and stubborn will shape more than warriors here — they shape resolve.",
+      "color": "#2a1f17"   // deep earthy brown
+    },
+
+    "stables": { 
+      "rName": "The Longhouse Stables", 
+      "backgroundImage": "https://soi-longhous.hyperchat.com/stables-hay-background.jpg",
+      "roomtop": "<center><img src='https://soi-testwork.hyperchat.com/HorseStables.png'><br><i>Warm breath and quiet hooves.</i></center>", 
+      "roomdesc": "Lanterns glow softly against timber beams, casting warm light across the stalls. Horses shift in their bedding, breath fogging in the cool air. Leather tack hangs neatly on the walls, worn smooth by years of hands. This place is more than shelter — it is a quiet heart of the settlement, where mounts rest and riders find a moment of peace.",
+      "color": "#1a1612"   // warm soot-black
+    },
+
+    "docks": {
+      "rName": "The Docks",
+      "backgroundImage": "https://soi-longhous.hyperchat.com/Docksbackground.jpg",
+      "roomtop": "<center><img src='https://soi-longhous.hyperchat.com/Dockstop.jpg'><br><i>The edge of the world begins here.</i></center>",
+      "roomdesc": "Salt hangs heavy in the air, clinging to rope and timber alike. Longships rest against the piers, their hulls marked by journeys made and journeys yet to come. News, blood, and fate all arrive here by water.",
+      "color": "#0d1118"   // midnight blue-black
+    },
+
+    "forest": {
+      "rName": "The Forest",
+      "backgroundImage": "https://soi-longhous.hyperchat.com/forestback.jpg",
+      "roomtop": "<center><img src='https://soi-longhous.hyperchat.com/foresttopforwoods.jpg'><br><i>The woods watch everything.</i></center>",
+      "roomdesc": "The trees close in as if listening. Moss softens every step, and shadows stretch longer than they should. Those who enter know the forest does not belong to them — they are merely allowed passage.",
+      "color": "#0b0f0b"   // deep forest shadow
+    },
+
+    "eirikr": {
+      "rName": "Eirikr’s Cabin",
+      "backgroundImage": "https://soi-testwork.hyperchat.com/bg.jpg",
+      "roomtop": "<center><img src='https://soi-longhous.hyperchat.com/EirikrHome.jpg'><br><i>Authority carried in silence.</i></center>",
+      "roomdesc": "This chamber carries weight. Furs line the walls and trophies are placed with purpose. Decisions are forged here in quiet moments, long before they are spoken aloud.",
+      "color": "#2f241c"   // dark authority brown
+    },
+
+    "healersroom": {
+      "rName": "The Healer’s Room",
+      "backgroundImage": "https://soi-longhous.hyperchat.com/healersbackground.jpg",
+      "roomtop": "<center><img src='https://soi-longhous.hyperchat.com/healersroom.jpeg'><br><i>Pain enters here—and leaves changed.</i></center>",
+      "roomdesc": "The scent of herbs and smoke lingers, masking pain but never erasing it. Cots line the walls, each having borne someone at their weakest. Here, wounds are tended — both seen and unseen.",
+      "color": "#3b2f23"   // warm herbal bronze
+    },
+
+    "bathhouse": {
+      "rName": "The Bath House",
+      "backgroundImage": "https://soi-longhous.hyperchat.com/bathbackground.jpg",
+      "roomtop": "<center><img src='https://soi-longhous.hyperchat.com/bathhouse.jpg'><br><i>Steel is set aside. Steam tells the truth.</i></center>",
+      "roomdesc": "Steam rolls thick through the room, blurring faces and softening truths. Weapons and titles are left outside. In the heat, scars speak louder than words.",
+      "color": "#3b2f23"   // warm bronze steam
+    },
+
+    "korbuscabin": {
+      "rName": "Korbus’s Cabin",
+      "backgroundImage": "https://soi-longhous.hyperchat.com/korbuscabinbackground.jpg",
+      "roomtop": "<center><img src='https://soi-longhous.hyperchat.com/Korbuscabinfirstpick.jpg'><br><i>Not yet a legend—becoming one.</i></center>",
+      "roomdesc": "Simple, worn, and honest. Every tool here has purpose, every mark tells a story. Greatness has not yet arrived — but it is quietly being forged.",
+      "color": "#2a1f17"   // honest deep brown
+    },
+
+    "keldascabin": {
+      "rName": "Kelda’s Cabin",
+      "backgroundImage": "https://soi-longhous.hyperchat.com/keldabackground.jpg",
+      "roomtop": "<center><img src='https://soi-longhous.hyperchat.com/keldascabin.jpg'><br><i>Some truths are whispered.</i></center>",
+      "roomdesc": "Low light and quiet corners define this space. Charms, keepsakes, and half-finished thoughts linger in the air. Some truths are spoken softly here — others never leave at all.",
+      "color": "#1a1418"   // intimate violet-black shadow
+    },
+
+    "astrid": {
+      "rName": "Astrid's Alcove",
+      "backgroundImage": "https://soi-longhous.hyperchat.com/Astrid-Alcove-Furbackground.jpg",
+      "roomtop": "<center><img src='https://soi-longhous.hyperchat.com/Astrid-Alcove.png'><br><i>Happy within her creations.</i></center>",
+      "roomdesc": "A cozy creative nook filled with textures, furs, and quiet focus. Here, craft replaces chaos and every piece made carries a little bit of the maker's spirit.",
+      "color": "#2f2620"   // warm creative brown
+    },
+
+    "longhousehall": {
+      "rName": "The Great Longhouse Hall",
+      "backgroundImage": "https://soi-longhous.hyperchat.com/bottomlayerforlonghouse.jpg",
+      "roomtop": "<center><img src='https://soi-longhous.hyperchat.com/Longhouseroompagebackroomtop.png'><br><i>All paths lead back to the fire.</i></center>",
+      "roomdesc": "Firelight dances across timber beams darkened by age and smoke. Voices gather, meals are shared, and disputes are settled beneath one roof. No matter where one wanders, this hall remains the heart.",
+      "color": "#1a1612"   // warm hearth black
+    },
+
+    "outerring": {
+      "rName": "The Outer Ring",
+      "backgroundImage": "https://soi-longhous.hyperchat.com/OOCbackgrounduse.jpg",
+      "roomtop": "<center><img src='https://soi-longhous.hyperchat.com/OOCtopuse.png'><br><i>Where voices speak beyond the saga.<br>THIS IS AN OOC VIEW</i><br></center>",
+      "roomdesc": "This quiet chamber sits just beyond the fire circle. Here, warriors set down their weapons and speak plainly. The walls remember stories not yet told, and the hearth glows with warmth not bound to any one tale.",
+      "color": "#0b0b0b"   // neutral charcoal
+    }
+
+  }
+};
